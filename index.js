@@ -56,6 +56,7 @@ export { default as buildUrl } from './lib/SearchAndSort/buildUrl';
 export * from './lib/SearchAndSort/requestUrlLimit';
 
 export { default as Settings } from './lib/Settings';
+export { default as CustomMenuSettings } from './lib/Settings/CustomMenuSettings';
 
 export { default as Tags } from './lib/Tags';
 export { default as withTags } from './lib/Tags/withTags';

@@ -14,6 +14,7 @@
 * Make `<ProfilePicture>` tests more reliable. Refs STSMACOM-968.
 * Only retrieve active password-validation rules. Refs STSMACOM-964.
 * `ControlledVocab` - add a `dismissPane` property to dismiss a full-width component. Refs STSMACOM-966.
+* `<EditableList>` - add opt-in `reorderable` and `onReorder` props for drag-and-drop reordering of rows; `<CustomMenuSettings>` uses them to save links in the order shown. Refs UXPROD-2891.
 
 ## 10.1.0 IN PROGRESS
 

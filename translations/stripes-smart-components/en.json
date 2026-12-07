@@ -176,6 +176,7 @@
   "notes.displayAsPopup.users": "Users app",
   "status": "Status",
   "actions": "Actions",
+  "customMenus.required": "Required",
   "assigned": "Assigned",
   "unassigned": "Unassigned",
   "notes.deleteNote": "Delete note",

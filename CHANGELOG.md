@@ -16,6 +16,8 @@
 * `ControlledVocab` - add a `dismissPane` property to dismiss a full-width component. Refs STSMACOM-966.
 * Modern Lint. Refs STSMACOM-971.
 * Remove stripes-logger from deps tree. Refs STSMACOM-980.
+* Rewrite `ControlledVocab` as a stand-alone, react-query component unattached to `EditableList`. Refs STSMACOM-978.
+* Disable `ControlledVocab`'s save/delete buttons while the form is submitting. Refs STSMACOM-978.
 
 ## 10.1.0 IN PROGRESS
 

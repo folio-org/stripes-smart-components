@@ -2,32 +2,30 @@
 
 ## Introduction
 
-Password validation component provides validation feature for user password based on
-validation rules retrieved from backend in a form of regular expressions.
+Password validation component validates passwords againts reg-ex rules retrieved via API.
 
 ## Usage
 
-The following code shows how use the component:
+A `react-final-form` field. It must render inside a react-query `QueryClientProvider` (provided by stripes-core) and a `<Form>`. 
+
 ```javascript
 import { PasswordValidationField } from '@folio/stripes-smart-components';
 
-constructor() {
-  // connect component via stripes so it becomes possible to load validation rules from backend
-  this.passwordField = props.stripes.connect(PasswordValidationField);
-}
-
-render() {
-  return (
-    <form>
-      ...
-      <this.passwordField
-        id="new-password"
-        name="newPassword"
-        label="Label"
-        username="diku_admin"
-      />
-      ...
-    </form>
-  );
-}
+<PasswordValidationField
+  id="new-password"
+  name="newPassword"
+  label="Label"
+  username="diku_admin"
+/>
 ```
+
+## Props
+
+* `username` (required): substituted into the `no_user_name` rule.
+* `token`: sent as `x-okapi-token` when fetching rules, for use before login.
+* `validate`: array of extra validators, run before the rules.
+* `validationHandler`: `(errors: string[]) => node`, maps failed rule message ids to an error.
+* Any other props go to `<Field>`, and may override `type` (default `password`) and `component` (default `TextField`).
+
+The field is disabled while the rules load, so no value can be entered before validation is possible. If the rules fail to load, the field is enabled and no rule validation is applied.
+

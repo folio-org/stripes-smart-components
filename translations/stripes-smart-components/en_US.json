@@ -285,5 +285,7 @@
     "customFields.displayInAccordion": "Display in accordion",
     "customFields.warning.missingAttribute": "Could not display field {name} because a required attribute is missing.",
     "customFields.error.get": "Unable to retrieve custom field data due to a module error. Please try again. If problem persists please contact your system administrator.",
-    "customFields.sectionTitle.error.get": "Unable to retrieve section title due to a module error. Please try again. If problem persists please contact your system administrator."
+    "customFields.sectionTitle.error.get": "Unable to retrieve section title due to a module error. Please try again. If problem persists please contact your system administrator.",
+    "customLinks.settings": "Custom links",
+    "customLinks.substitutionHelp": "Link text and anchors support handlebars-style token substitution. For example, the strings <code>User: '{{user.personal.name}}'</code> and <code>https://example.edu?query='{{user.barcode}}'</code> will be transformed, respectively, to <code>User: Test</code> and <code>https://example.edu?query=271828</code> when given the object <code>'{ user: { personal: { name: \"Test\" }, barcode: \"271828\" } }'</code>. Available substitutions are listed below."
 }

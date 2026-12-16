@@ -19,6 +19,7 @@
 * Allow props to `<PasswordValidationField>` to override default, hard-code values. Refs STSMACOM-981.
 * Rewrite `ControlledVocab` as a stand-alone, react-query component unattached to `EditableList`. Refs STSMACOM-978.
 * Disable `ControlledVocab`'s save/delete buttons while the form is submitting. Refs STSMACOM-978.
+* Support `fieldComponents` and edit-mode `formatter` columns in the rewritten `ControlledVocab`. Refs STSMACOM-978.
 
 ## 10.1.0 IN PROGRESS
 

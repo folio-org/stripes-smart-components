@@ -87,7 +87,7 @@ baseUrl | string | API path, e.g. `groups` | | true
 canCreate | bool | false hides the New button, e.g. for lack of permission | `true` |
 clientGeneratePk | boolean or string | true to generate a UUID `id` for new values; a string to generate it under that property name; false to let the API generate it. Ignored for `refdata` | `true` |
 columnMapping | object | map from field name to human-readable column heading | `{}` |
-columnWidths | object | map from column name to width, merged over the default | `{ actions: '200px' }` |
+columnWidths | object | map from column name to width; replaces the default, so the widths should total 100%, including `actions`. The default fits the table to the pane: the data columns share 80% equally and `actions` gets 20% | |
 dismissPane | func | if present, the pane is dismissible and calls this on close | |
 editable | bool | false hides the New, edit, and delete controls | `true` |
 fieldComponents | object | map from field name to a function that renders its edit-mode `<Field>`; see above | `{}` |

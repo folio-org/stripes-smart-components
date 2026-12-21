@@ -176,6 +176,7 @@
   "notes.displayAsPopup.users": "Users app",
   "status": "Status",
   "actions": "Actions",
+  "customMenus.required": "Required",
   "assigned": "Assigned",
   "unassigned": "Unassigned",
   "notes.deleteNote": "Delete note",
@@ -287,5 +288,8 @@
   "editableList.confirmationModal.cancelLabel": "No, do not delete",
   "editableList.confirmationModal.confirmLabel": "Yes, delete",
   "error.badRequest": "Search could not be processed for {query}. Please check your query and try again.",
-  "error.requestUrlLimit": "Search URI request character limit has been exceeded. The character limit is {limit}. Please revise your search and/or facet selections."
+  "error.requestUrlLimit": "Search URI request character limit has been exceeded. The character limit is {limit}. Please revise your search and/or facet selections.",
+
+  "customLinks.settings": "Custom links",
+  "customLinks.substitutionHelp": "Link text and anchors support handlebars-style token substitution. For example, the strings <code>User: '{{user.personal.name}}'</code> and <code>https://example.edu?query='{{user.barcode}}'</code> will be transformed, respectively, to <code>User: Test</code> and <code>https://example.edu?query=271828</code> when given the object <code>'{ user: { personal: { name: \"Test\" }, barcode: \"271828\" } }'</code>. Available substitutions are listed below."
 }

@@ -17,6 +17,8 @@
 * Modern Lint. Refs STSMACOM-971.
 * Remove stripes-logger from deps tree. Refs STSMACOM-980.
 * Allow props to `<PasswordValidationField>` to override default, hard-code values. Refs STSMACOM-981.
+* `<EditableList>` - add opt-in `reorderable` and `onReorder` props for drag-and-drop reordering of rows. Refs STSMACOM-979.
+* Supply `<CustomLinksSettings>` to handle custom link management via a Settings pane. Refs STSMACOM-979.
 
 ## 10.1.0 IN PROGRESS
 

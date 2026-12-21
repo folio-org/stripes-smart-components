@@ -73,3 +73,7 @@
     left: 0;
   }
 }
+
+.dragHandle {
+  cursor: grab;
+}

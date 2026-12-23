@@ -17,6 +17,7 @@
 * Modern Lint. Refs STSMACOM-971.
 * Remove stripes-logger from deps tree. Refs STSMACOM-980.
 * Allow props to `<PasswordValidationField>` to override default, hard-code values. Refs STSMACOM-981.
+* `<EntryManager>` - check the `put` permission instead of `post` to show the "Edit" item in the actions menu. Fixes STSMACOM-985.
 
 ## 10.1.0 IN PROGRESS
 

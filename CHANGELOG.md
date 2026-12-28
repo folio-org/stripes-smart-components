@@ -17,6 +17,7 @@
 * Modern Lint. Refs STSMACOM-971.
 * Remove stripes-logger from deps tree. Refs STSMACOM-980.
 * Allow props to `<PasswordValidationField>` to override default, hard-code values. Refs STSMACOM-981.
+* Replace hard-coded colors with CSS variables to facilitate support for a dark color-scheme. Refs STSMACOM-986.
 
 ## 10.1.0 IN PROGRESS
 

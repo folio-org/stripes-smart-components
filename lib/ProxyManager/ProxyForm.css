@@ -7,6 +7,6 @@
 .error {
   margin-top: 1px;
   margin-left: 24px;
-  color: #f00;
+  color: var(--error);
   font-size: var(--font-size-small);
 }

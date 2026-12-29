@@ -7,6 +7,6 @@
 .optionsLeftMessage {
   display: block;
   margin-bottom: 0.65rem;
-  color: #666;
+  color: var(--color-text-p2);
   font-size: 0.7085rem;
 }

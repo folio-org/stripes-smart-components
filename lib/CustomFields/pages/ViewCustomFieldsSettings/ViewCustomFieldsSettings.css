@@ -1,5 +1,5 @@
 .sectionTitle {
-  color: #616161;
+  color: var(--color-text-p2);
   font-weight: bold;
   font-size: 1.8em !important;
 }

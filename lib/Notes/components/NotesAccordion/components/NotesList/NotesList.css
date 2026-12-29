@@ -1,5 +1,5 @@
 .NoteDetailsButton {
-  color: #024c90; /* blue colour that has good contrast with background for tritanopia */
+  color: light-dark(#024c90, #8ab4f8); /* blue colour that has good contrast with background for tritanopia */
   padding: 0 10px;
 
   &:first-child {

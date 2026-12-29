@@ -1,7 +1,7 @@
 @import '@folio/stripes-components/lib/variables';
 
 .FieldAccordionDraggableWrapper {
-  background-color: #fff;
+  background-color: var(--bg);
 }
 
 .FieldAccordionDraggableWrapper--dragging {
